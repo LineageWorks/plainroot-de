@@ -1,0 +1,9 @@
+[submodule "plainroot-games"]
+	path = plainroot-games
+	url = ./plainroot-games/
+[submodule "plainroot-desktop"]
+	path = plainroot-desktop
+	url = ./plainroot-desktop/
+[submodule "plainroot-agent-memory"]
+	path = plainroot-agent-memory
+	url = ./plainroot-agent-memory/
