@@ -229,9 +229,11 @@ Important conclusions:
    window and dialog lifecycle, event routing, and render coordination.
 12. Build `plainroot-about` as a small read-only toolkit application and
     end-to-end consumer.
-13. Include `plainroot-editor` as a workspace toolkit application. Its current
-    whole-document model is limited to 64 MiB; larger-file editing remains a
-    separate future requirement.
+13. Include `plainroot-editor` as a workspace toolkit application. Normal
+    opens use the file-backed path from 8 through 256 MiB. Whole-document
+    mode retains its 64 MiB limit. The development laptop is the minimum
+    supported configuration for this release. See the
+    [Editor release decision](plainroot-desktop/plainroot-docs/plainroot-editor-large-document-design.md#256-mib-release-decision).
 14. Build `plainroot-appearance` as the first full-feature toolkit application,
     with wallpaper- and palette-derived themes as its primary workflow. Keep
     generator packaging decisions open during this rewrite.
