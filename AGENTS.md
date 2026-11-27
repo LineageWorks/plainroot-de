@@ -184,8 +184,8 @@ entries under `.agents/skills/` link to its canonical skill directories.
 
 ## Shared development scripts
 
-`plainroot-scripts` is the sibling checkout for shared Meson and locale
-operations. Desktop and Games use it from their existing Just recipes. Follow
+`plainroot-scripts` provides shared Meson, locale, and repository operations.
+Desktop pins it as a submodule and Games uses the sibling checkout. Follow
 the [script usage skill](plainroot-skills/skills/plainroot-script-usage/SKILL.md)
 when running shared commands and the
 [script integration skill](plainroot-skills/skills/plainroot-script-integration/SKILL.md)

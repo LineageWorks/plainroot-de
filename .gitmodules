@@ -12,4 +12,4 @@
 	url = https://github.com/LineageWorks/plainroot-skills.git
 [submodule "plainroot-scripts"]
 	path = plainroot-scripts
-	url = ./plainroot-scripts/
+	url = https://github.com/LineageWorks/plainroot-scripts.git
