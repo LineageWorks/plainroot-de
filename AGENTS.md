@@ -182,6 +182,15 @@ The `plainroot-skills` submodule owns the shared Plainroot skills. Initialize
 the pinned checkout with `git submodule update --init plainroot-skills`. The
 entries under `.agents/skills/` link to its canonical skill directories.
 
+## Shared development scripts
+
+`plainroot-scripts` is the sibling checkout for shared Meson and locale
+operations. Desktop and Games use it from their existing Just recipes. Follow
+the [script usage skill](plainroot-skills/skills/plainroot-script-usage/SKILL.md)
+when running shared commands and the
+[script integration skill](plainroot-skills/skills/plainroot-script-integration/SKILL.md)
+when reusing them from another project.
+
 ## Consumer application localization
 
 When creating or extending a user-facing consumer application, apply the
