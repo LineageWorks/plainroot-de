@@ -176,10 +176,16 @@ of one large schema owned by every project. Persistent settings should remain
 owned by the settings daemon; applications should subscribe to changes rather
 than editing settings files directly.
 
+## Shared skills
+
+The `plainroot-skills` submodule owns the shared Plainroot skills. Initialize
+the pinned checkout with `git submodule update --init plainroot-skills`. The
+entries under `.agents/skills/` link to its canonical skill directories.
+
 ## Consumer application localization
 
 When creating or extending a user-facing consumer application, apply the
-[PlainrootDE consumer localization skill](plainroot-desktop/.agents/skills/plainroot-consumer-localization/SKILL.md).
+[PlainrootDE consumer localization skill](plainroot-skills/skills/plainroot-consumer-localization/SKILL.md).
 Provide English source strings and complete German (`de`, Deutsch), Russian
 (`ru`), Arabic (`ar`), and Hebrew (`he`) catalogs with the application.
 

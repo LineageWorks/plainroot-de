@@ -7,3 +7,6 @@
 [submodule "plainroot-agent-memory"]
 	path = plainroot-agent-memory
 	url = ./plainroot-agent-memory/
+[submodule "plainroot-skills"]
+	path = plainroot-skills
+	url = https://github.com/LineageWorks/plainroot-skills.git
