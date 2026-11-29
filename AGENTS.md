@@ -1,9 +1,12 @@
 # PlainrootDE Project Family
 
 This directory holds shared instructions and private or consumer projects for
-the PlainrootDE project family. The canonical development root is
-`plainroot-desktop/`, which contains the desktop superproject and its library and
-application submodules. Keep the parent directory available for private
+the PlainrootDE project family. The development workspace contains four
+independently cloneable aggregate roots: `plainroot-desktop/` for desktop
+services and system applications, `plainroot-api/` for reusable libraries,
+`plainroot-desktop-consumers/` for Calculator, Editor, RSS, and Terminal, and
+`plainroot-desktop-consumers-extra/` for Billiards. Each root owns its `Justfile`,
+build tree, and component pins. Keep the parent directory available for private
 project material and independent projects that consume the development
 libraries; do not assume its sibling directories are duplicate checkouts or
 remove them without an explicit request and an inventory.
@@ -11,8 +14,8 @@ remove them without an explicit request and an inventory.
 Use branches or separate clones for large changes or replacements when the
 user requests them, or recommend that workflow when it will make a change
 safer to review. Keep independent consumer projects separate unless the user
-promotes them into the desktop. `plainroot-editor` is now an integrated desktop
-application at `plainroot-desktop/plainroot-editor`.
+promotes them into the desktop. `plainroot-editor` is owned by the
+`plainroot-desktop-consumers` root.
 
 ## Product direction
 

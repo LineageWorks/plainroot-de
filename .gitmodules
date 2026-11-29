@@ -4,6 +4,15 @@
 [submodule "plainroot-desktop"]
 	path = plainroot-desktop
 	url = ./plainroot-desktop/
+[submodule "plainroot-api"]
+	path = plainroot-api
+	url = git@github.com:LineageWorks/plainroot-api.git
+[submodule "plainroot-desktop-consumers"]
+	path = plainroot-desktop-consumers
+	url = git@github.com:LineageWorks/plainroot-desktop-consumers.git
+[submodule "plainroot-desktop-consumers-extra"]
+	path = plainroot-desktop-consumers-extra
+	url = git@github.com:LineageWorks/plainroot-desktop-consumers-extra.git
 [submodule "plainroot-agent-memory"]
 	path = plainroot-agent-memory
 	url = ./plainroot-agent-memory/
