@@ -264,13 +264,12 @@ Important conclusions:
 
 ## Current plainroot-wayland findings
 
-The initial `plainroot-wayland` 0.1.0 library provides a versioned C API for
-display connection and event dispatch, `wl_output` snapshots, ordinary
-`xdg-shell` toplevel lifecycle, and keyboard/pointer events. It uses opaque
-handles and exports no Wayland or XKB types in its public header. Layer-shell,
-fractional-scale, text-input, and touchpad-gesture support remain future
-optional capabilities. The C probe and shared-library build are in the
-`plainroot-wayland` repository.
+`plainroot-wayland` 0.8.0 provides display dispatch, output snapshots,
+keyboard and pointer input, and ordinary `xdg-shell` toplevels. It detects
+layer-shell and text-input-v3 capabilities and reports compositor suspension
+for supported toplevels. Applications use opaque C handles for these APIs.
+Fractional scaling and touchpad-specific gestures are future capabilities.
+The C probe and protocol tests live in the `plainroot-wayland` repository.
 
 ## Current wallpaperd findings
 
