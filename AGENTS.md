@@ -194,6 +194,11 @@ when running shared commands and the
 [script integration skill](plainroot-skills/skills/plainroot-script-integration/SKILL.md)
 when reusing them from another project.
 
+For a nested agent debug session, pass `--agent-project <project-name>` to
+Desktop's `just debug-session`, or set `PLAINROOT_DEBUG_PROJECT` when using a
+consumer wrapper. Use the project under review and leave its special workspace
+hidden. The user can open it from the host panel.
+
 ## Consumer application localization
 
 When creating or extending a user-facing consumer application, apply the
