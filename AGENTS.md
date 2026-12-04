@@ -194,6 +194,11 @@ when running shared commands and the
 [script integration skill](plainroot-skills/skills/plainroot-script-integration/SKILL.md)
 when reusing them from another project.
 
+For a nested agent debug session, pass `--agent-project <project-name>` to
+Desktop's `just debug-session`, or set `PLAINROOT_DEBUG_PROJECT` when using a
+consumer wrapper. Use the project under review and leave its special workspace
+hidden. The user can open it from the host panel.
+
 ## Consumer application localization
 
 When creating or extending a user-facing consumer application, apply the
@@ -264,13 +269,15 @@ Important conclusions:
 
 ## Current plainroot-wayland findings
 
-The initial `plainroot-wayland` 0.1.0 library provides a versioned C API for
-display connection and event dispatch, `wl_output` snapshots, ordinary
-`xdg-shell` toplevel lifecycle, and keyboard/pointer events. It uses opaque
-handles and exports no Wayland or XKB types in its public header. Layer-shell,
-fractional-scale, text-input, and touchpad-gesture support remain future
-optional capabilities. The C probe and shared-library build are in the
-`plainroot-wayland` repository.
+`plainroot-wayland` 0.10.0 provides display dispatch, live output snapshots,
+keyboard and pointer input, and ordinary `xdg-shell` toplevels. It detects
+layer-shell and text-input-v3 capabilities and reports compositor suspension
+for supported toplevels. Applications use opaque C handles for these APIs.
+When a compositor exposes pointer gestures, clients can receive swipe and pinch
+sequences, including cancellation on focus or seat loss. Toplevels on the same
+connection can establish a local transient parent before mapping. Fractional
+scaling remains a future capability.
+The C probe and protocol tests live in the `plainroot-wayland` repository.
 
 ## Current wallpaperd findings
 
