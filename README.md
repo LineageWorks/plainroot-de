@@ -10,6 +10,7 @@ commit for each project and provides the shared workspace documentation.
 | Path | Purpose |
 | --- | --- |
 | `plainroot-api/` | Reusable Plainroot libraries and APIs |
+| `plainroot-art/` | Artwork, wallpapers, branding, and asset collections |
 | `plainroot-desktop/` | Desktop services and system applications |
 | `plainroot-desktop-consumers/` | Calculator, Editor, RSS, and Terminal |
 | `plainroot-desktop-consumers-extra/` | Billiards and extra consumer projects |

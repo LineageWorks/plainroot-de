@@ -25,3 +25,6 @@
 [submodule "plainroot-skills"]
 	path = plainroot-skills
 	url = git@github.com:LineageWorks/plainroot-skills.git
+[submodule "plainroot-art"]
+	path = plainroot-art
+	url = git@github.com:LineageWorks/plainroot-art.git
