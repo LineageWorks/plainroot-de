@@ -4,7 +4,7 @@ This directory holds shared instructions and private or consumer projects for
 the PlainrootDE project family. The development workspace contains four
 independently cloneable aggregate roots: `plainroot-desktop/` for desktop
 services and system applications, `plainroot-api/` for reusable libraries,
-`plainroot-desktop-consumers/` for Calculator, Editor, RSS, and Terminal, and
+`plainroot-desktop-consumers/` for Calculator, Editor, File Manager, RSS, and Terminal, and
 `plainroot-desktop-consumers-extra/` for Billiards. Each root owns its `Justfile`,
 build tree, and component pins. Keep the parent directory available for private
 project material and independent projects that consume the development

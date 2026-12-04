@@ -12,7 +12,7 @@ commit for each project and provides the shared workspace documentation.
 | `plainroot-api/` | Reusable Plainroot libraries and APIs |
 | `plainroot-art/` | Artwork, wallpapers, branding, and asset collections |
 | `plainroot-desktop/` | Desktop services and system applications |
-| `plainroot-desktop-consumers/` | Calculator, Editor, RSS, and Terminal |
+| `plainroot-desktop-consumers/` | Calculator, Editor, File Manager, RSS, and Terminal |
 | `plainroot-desktop-consumers-extra/` | Billiards and extra consumer projects |
 | `plainroot-devtools/` | Developer tools |
 | `plainroot-games/` | Games and game experiments |
