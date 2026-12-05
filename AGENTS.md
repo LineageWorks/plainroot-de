@@ -132,12 +132,13 @@ UTF-8 strings and keep their own message catalogs. `plainroot-config` typed
 values and schemas may validate semantic theme snapshots, while theme data
 stays versioned and data-only rather than using application Lua as its format.
 See the canonical
-[PlainrootDE toolkit roadmap](plainroot-docs/plainroot-toolkit-roadmap.md) and
-[PlainrootDE appearance roadmap](plainroot-docs/plainroot-appearance-roadmap.md) for
+[PlainrootDE toolkit roadmap](plainroot-desktop/plainroot-docs/plainroot-toolkit-roadmap.md) and
+[PlainrootDE appearance roadmap](plainroot-desktop/plainroot-docs/plainroot-appearance-roadmap.md) for
 decisions and delivery milestones. The
-[audio visualizer roadmap](plainroot-docs/plainroot-audio-visualizer-roadmap.md)
+[audio visualizer roadmap](plainroot-desktop/plainroot-docs/plainroot-audio-visualizer-roadmap.md)
 records its ownership and delivery plan. Project-family documentation is
-tracked in the `plainroot-docs` repository.
+tracked in the private `plainroot-docs` repository. These links resolve when
+maintainers clone it under `plainroot-desktop/` as described in the Desktop README.
 
 Avoid one giant library that owns rendering, Wayland, audio, configuration,
 and widgets. Keep dependencies acyclic and make each layer independently

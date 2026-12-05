@@ -19,7 +19,6 @@ commit for each project and provides the shared workspace documentation.
 | `plainroot-scripts/` | Shared development scripts |
 | `plainroot-skills/` | Shared agent skills |
 | `plainroot-agent-memory/` | Project-scoped agent memory tooling and records |
-| `short-term-mem/` | Umbrella-owned short-term memory notes and proposals |
 
 ## Clone and update
 
@@ -38,4 +37,3 @@ just init
 
 Each project is versioned independently. Commit and push changes from that
 project first, then commit the updated submodule pointer in this umbrella.
-Changes under `short-term-mem/` belong directly to this repository.
