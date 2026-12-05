@@ -58,7 +58,7 @@ Responsibilities:
   application configures the process logger once; libraries emit component
   names and typed context fields. The initial synchronous stderr adapter uses
   spdlog. Keep backend types and configuration out of public APIs.
-- `plainroot-config`: Lua 5.4 execution policy, XDG paths, typed values, schema
+- `plainroot-config`: Lua 5.4 or 5.5 execution policy, XDG paths, typed values, schema
   validation, diagnostics, includes, migration, file watching, and
   transactional reload.
 - `plainroot-settings-client`: typed access to the settings daemon and its
