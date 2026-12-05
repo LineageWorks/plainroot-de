@@ -1,30 +1,30 @@
 [submodule "plainroot-agent-memory"]
 	path = plainroot-agent-memory
-	url = git@github.com:LineageWorks/plainroot-agent-memory.git
+	url = https://github.com/LineageWorks/plainroot-agent-memory.git
 [submodule "plainroot-api"]
 	path = plainroot-api
-	url = git@github.com:LineageWorks/plainroot-api.git
+	url = https://github.com/LineageWorks/plainroot-api.git
 [submodule "plainroot-desktop"]
 	path = plainroot-desktop
-	url = git@github.com:LineageWorks/plainroot-desktop.git
+	url = https://github.com/LineageWorks/plainroot-desktop.git
 [submodule "plainroot-desktop-consumers"]
 	path = plainroot-desktop-consumers
-	url = git@github.com:LineageWorks/plainroot-desktop-consumers.git
+	url = https://github.com/LineageWorks/plainroot-desktop-consumers.git
 [submodule "plainroot-desktop-consumers-extra"]
 	path = plainroot-desktop-consumers-extra
-	url = git@github.com:LineageWorks/plainroot-desktop-consumers-extra.git
+	url = https://github.com/LineageWorks/plainroot-desktop-consumers-extra.git
 [submodule "plainroot-devtools"]
 	path = plainroot-devtools
-	url = git@github.com:LineageWorks/plainroot-devtools.git
+	url = https://github.com/LineageWorks/plainroot-devtools.git
 [submodule "plainroot-games"]
 	path = plainroot-games
-	url = git@github.com:LineageWorks/plainroot-games.git
+	url = https://github.com/LineageWorks/plainroot-games.git
 [submodule "plainroot-scripts"]
 	path = plainroot-scripts
-	url = git@github.com:LineageWorks/plainroot-scripts.git
+	url = https://github.com/LineageWorks/plainroot-scripts.git
 [submodule "plainroot-skills"]
 	path = plainroot-skills
-	url = git@github.com:LineageWorks/plainroot-skills.git
+	url = https://github.com/LineageWorks/plainroot-skills.git
 [submodule "plainroot-art"]
 	path = plainroot-art
-	url = git@github.com:LineageWorks/plainroot-art.git
+	url = https://github.com/LineageWorks/plainroot-art.git

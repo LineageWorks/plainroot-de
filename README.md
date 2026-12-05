@@ -25,7 +25,7 @@ commit for each project and provides the shared workspace documentation.
 Clone the umbrella and its projects with:
 
 ```sh
-git clone --recurse-submodules git@github.com:LineageWorks/plainroot-de.git
+git clone --recurse-submodules https://github.com/LineageWorks/plainroot-de.git
 ```
 
 For an existing checkout, initialize or synchronize the pinned project commits
@@ -37,3 +37,8 @@ just init
 
 Each project is versioned independently. Commit and push changes from that
 project first, then commit the updated submodule pointer in this umbrella.
+
+## License
+
+The workspace scripts, build files, and accompanying workspace documentation are
+licensed under the [MIT License](LICENSE). Each component retains its own license.
