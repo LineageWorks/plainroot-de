@@ -186,6 +186,11 @@ The `plainroot-skills` submodule owns the shared Plainroot skills. Initialize
 the pinned checkout with `git submodule update --init plainroot-skills`. The
 entries under `.agents/skills/` link to its canonical skill directories.
 
+When starting or changing a project in `plainroot-web`, follow the
+[web project artifacts skill](plainroot-skills/skills/plainroot-web-project-artifacts/SKILL.md).
+Maintain a Plainroot Modeler model and Plainroot Designer file for each project.
+Add its portable Plainroot IDE profile when the IDE supports that workflow.
+
 ## Shared development scripts
 
 `plainroot-scripts` provides shared Meson, locale, and repository operations.
