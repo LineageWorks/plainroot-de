@@ -44,3 +44,5 @@
 - Calculator keeps keypad labels visible when the system text size increases.
 - The IDE remembers each workspace's build system and toolchain choices
   across restarts.
+- Build profiles can move between IDE workspaces through export and
+  reviewed import.
