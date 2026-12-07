@@ -6,7 +6,7 @@ and builds PlainrootDE into a local development stage. The stage lives in the
 checkout. It does not install a desktop login session or replace system
 packages.
 
-## Install the build dependencies
+## Install Arch build dependencies
 
 Use an up-to-date x86_64 Arch Linux system. If you need to refresh the package
 database first, run a full upgrade with `sudo pacman -Syu`.
@@ -24,7 +24,7 @@ sudo pacman -S --needed \
   ffmpeg fontconfig freetype2 fribidi harfbuzz libxcursor libxkbcommon \
   shaderc vulkan-headers vulkan-icd-loader wayland wayland-protocols \
   giflib libavif libheif libjpeg-turbo libjxl libpng libraw librsvg libtiff \
-  libwebp openexr openjpeg2 libcanberra libpipewire libpulse libqalculate
+  libwebp openexr openjpeg2 libcanberra libpipewire libpulse
 ```
 
 The compiler must support C++23. `glib2` supplies `libgio-2.0` and
@@ -44,22 +44,14 @@ glslc --version
 ### Install the Cava analyzer library
 
 Plainroot Audio requires the Cava analyzer headers and library, version
-0.10.6 or later. Arch's `cava` package provides the command-line visualizer.
-An Arch development option is the community-maintained `libcava` package in
-the AUR. Review its `PKGBUILD` and accompanying files before building it.
+0.10.6 or later. Arch's `cava` package contains the command-line visualizer.
+The community-maintained AUR package `libcava` supplies the development
+library. Check for an existing analyzer first. Meson checks `cava.pc` and
+falls back to `libcava.pc`. For a library in a custom prefix, add its
+`lib/pkgconfig` directory to `PKG_CONFIG_PATH` and make its shared library
+available to the runtime loader.
 [Arch `cava` package files](https://archlinux.org/packages/extra/x86_64/cava/files/)
 · [AUR `libcava` build recipe](https://raw.githubusercontent.com/archlinux/aur/libcava/PKGBUILD)
-
-```sh
-git clone https://aur.archlinux.org/libcava.git
-# Review the package files, then run makepkg as your normal user.
-(cd libcava && makepkg --syncdeps --install)
-```
-
-Verify that the build can find the analyzer. Meson checks `cava.pc` first
-and falls back to `libcava.pc` if needed. For a library in a custom prefix,
-add its `lib/pkgconfig` directory to `PKG_CONFIG_PATH` and make its shared
-library available to the runtime loader.
 
 ```sh
 if pkg-config --atleast-version=0.10.6 cava; then
@@ -69,7 +61,16 @@ else
 fi
 ```
 
-## Prepare the runtime
+If the check fails, download and review the AUR `PKGBUILD` and accompanying
+files. Build as your regular user, then rerun the check.
+
+```sh
+git clone https://aur.archlinux.org/libcava.git
+# Review the package files before running makepkg.
+(cd libcava && makepkg --syncdeps --install)
+```
+
+## Install Arch runtime dependencies
 
 Run the graphical examples from a terminal in an active Wayland session.
 Install a Vulkan driver for the GPU in that session, such as `vulkan-radeon`
@@ -105,7 +106,21 @@ chooser fallback. Plainroot's own staged FileChooser routing is opt-in.
 sudo pacman -S --needed xdg-desktop-portal xdg-desktop-portal-gtk
 ```
 
-Install `grim` for screenshots or `wf-recorder` for recordings.
+Install optional runtime tools for the features you want to exercise.
+
+| Feature | Arch packages |
+| --- | --- |
+| SSHFS mounts managed by Networkd | `sshfs` and `fuse3` |
+| Auth and IDE credential storage | A running Secret Service provider such as `gnome-keyring` |
+| Debug screenshots and recordings | `grim` and `wf-recorder` |
+| Test notifications with `notify-send` | `libnotify` |
+
+For example, install the debug capture tools with
+`sudo pacman -S --needed grim wf-recorder`. Live SSHFS mounts also need
+an available `/dev/fuse` and a host session allowed to mount through
+`fusermount3`.
+[Arch `sshfs` package](https://archlinux.org/packages/extra/x86_64/sshfs/)
+· [Arch `gnome-keyring` package](https://archlinux.org/packages/extra/x86_64/gnome-keyring/)
 
 For localized sessions, enable the desired `UTF-8` entries in
 `/etc/locale.gen`, run `sudo locale-gen`, and verify with `locale -a`.
@@ -194,13 +209,14 @@ resolved recipe without starting it.
 Consumers, Extra Consumers, Dev Tools, Games, and Agent Memory own their
 own run and stage recipes. Build or stage them from their own directories.
 
-- **Consumers and Extra Consumers.** Terminal needs `libghostty-vt` 1.0.2
-  or later. Install it with `sudo pacman -S --needed libghostty-vt` and run
-  `pkg-config --atleast-version=1.0.2 libghostty-vt` to check it. For a
-  custom build, the Terminal README describes a user-owned prefix and the
-  supported static package. The other consumer applications use the base
-  dependencies above.
-  [Arch libghostty-vt package](https://archlinux.org/packages/extra/x86_64/libghostty-vt/)
+- **Consumers and Extra Consumers.** Calculator needs `libqalculate` and
+  Terminal needs `libghostty-vt` 1.0.2 or later. Install both with
+  `sudo pacman -S --needed libqalculate libghostty-vt`. Verify them with
+  `pkg-config --atleast-version=4.0.0 libqalculate` and
+  `pkg-config --atleast-version=1.0.2 libghostty-vt`. For a custom Terminal
+  dependency build, see its README for a user-owned prefix and static package.
+  [Arch libqalculate package](https://archlinux.org/packages/extra/x86_64/libqalculate/)
+  · [Arch libghostty-vt package](https://archlinux.org/packages/extra/x86_64/libghostty-vt/)
   · [Consumers](https://github.com/LineageWorks/plainroot-desktop-consumers)
   · [Terminal](https://github.com/LineageWorks/plainroot-terminal#build-from-plainroot-desktop-consumers)
   · [Extra Consumers](https://github.com/LineageWorks/plainroot-desktop-consumers-extra)
@@ -211,6 +227,9 @@ own run and stage recipes. Build or stage them from their own directories.
   import and debugger integrations.
   [Dev Tools](https://github.com/LineageWorks/plainroot-devtools)
   · [Agent Memory](https://github.com/LineageWorks/plainroot-agent-memory)
-- **Games.** The Games recipes prepare the pinned Godot editor and export
-  templates, use CMake and Ninja for extensions, and keep a separate stage.
-  [Games](https://github.com/LineageWorks/plainroot-games)
+- **Games.** Install `unzip` with `sudo pacman -S --needed unzip` before
+  running the recipes that prepare the pinned Godot editor and export
+  templates. Games uses CMake and Ninja for extensions and keeps a separate
+  stage.
+  [Arch unzip package](https://archlinux.org/packages/extra/x86_64/unzip/)
+  · [Games](https://github.com/LineageWorks/plainroot-games)
