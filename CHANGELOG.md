@@ -18,3 +18,5 @@
   skills to the workspace.
 - Fixed clean Games exports on the pinned Godot editor and verified startup
   from all six staged executables.
+- Made the Consumers stage relocatable when Terminal uses a workspace-local
+  shared backend.
