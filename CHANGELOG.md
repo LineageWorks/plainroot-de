@@ -42,6 +42,8 @@
 - Documented Arch Linux development dependencies and how to run staged and
   nested debug sessions. PlainrootDE has no official installation route yet.
 - Added SDK support for bounded file and Lua reads through an open directory.
+- System Monitor uses one directory for its manifest, views, and graph files.
+  Verified native reload, concurrent source renames, and outside links.
 - Calculator keeps keypad labels visible when the system text size increases.
 - The IDE remembers each workspace's build system and toolchain choices
   across restarts.
