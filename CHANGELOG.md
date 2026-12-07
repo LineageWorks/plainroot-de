@@ -52,3 +52,5 @@
   reviewed import.
 - Storaged cancels pending local storage operations when their requester
   disconnects before dispatch.
+- Fixed `plainroot-ctl network disconnect` for mount IDs copied from its
+  network list.
