@@ -34,3 +34,5 @@
   resumes updating when the provider returns.
 - Appearance protects newer wallpaper assignments and effects from stale
   apply requests.
+- Orca announces focus when opening or dismissing an Editor preview. Keyboard
+  focus stays on the active control through live resize and larger Hebrew text.
