@@ -31,3 +31,5 @@
 - Verified staged Vulkan recovery after a compositor disconnect on Labwc.
 - System Monitor clears stale live readings during a provider outage and
   resumes updating when the provider returns.
+- Appearance protects newer wallpaper assignments and effects from stale
+  apply requests.
