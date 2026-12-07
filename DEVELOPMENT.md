@@ -73,13 +73,24 @@ git clone https://aur.archlinux.org/libcava.git
 ## Install Arch runtime dependencies
 
 Run the graphical examples from a terminal in an active Wayland session.
-Install a Vulkan driver for the GPU in that session, such as `vulkan-radeon`
-for AMD or `vulkan-intel` for Intel. Install the Vulkan diagnostic tools,
-desktop settings schemas, and fonts with the first command below. Add
-Hyprland and WezTerm if you will use nested debugging. A Hyprland host is
-required for the device profiles and special-workspace options.
+Install a Vulkan driver for the GPU running your Wayland session. Use the
+matching command if you need to install the Mesa driver for AMD or Intel.
+For other GPUs, check the Arch Vulkan setup guide.
+
+| GPU | Install command |
+| --- | --- |
+| AMD | `sudo pacman -S --needed vulkan-radeon` |
+| Intel | `sudo pacman -S --needed vulkan-intel` |
+
 [Arch Vulkan setup](https://wiki.archlinux.org/title/Vulkan)
-· [Desktop debug workflow](https://github.com/LineageWorks/plainroot-desktop#tasks)
+· [AMD driver package](https://archlinux.org/packages/extra/x86_64/vulkan-radeon/)
+· [Intel driver package](https://archlinux.org/packages/extra/x86_64/vulkan-intel/)
+
+Install the diagnostic tools, desktop settings schemas, and fonts. Run
+`vulkaninfo --summary` to check that Vulkan detects your GPU. Add Hyprland
+and WezTerm if you will use nested debugging. A Hyprland host is required
+for the device profiles and special-workspace options.
+[Desktop debug workflow](https://github.com/LineageWorks/plainroot-desktop#tasks)
 
 ```sh
 sudo pacman -S --needed vulkan-tools gsettings-desktop-schemas noto-fonts
