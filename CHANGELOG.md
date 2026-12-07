@@ -46,3 +46,5 @@
   across restarts.
 - Build profiles can move between IDE workspaces through export and
   reviewed import.
+- Storaged cancels pending local storage operations when their requester
+  disconnects before dispatch.
