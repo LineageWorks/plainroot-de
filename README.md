@@ -5,6 +5,10 @@ projects. Project repositories remain separate Git submodules with their own
 history, build trees, and `Justfile`s. The umbrella records the checked-out
 commit for each project and provides the shared workspace documentation.
 
+**PlainrootDE is in early development and has no official installation route.**
+For Arch Linux dependencies and local staged and nested debug sessions, see
+the [development guide](DEVELOPMENT.md).
+
 ## Projects
 
 | Path | Purpose |
@@ -53,6 +57,8 @@ staged build. Publish the pinned commits through their owning repositories,
 then publish the umbrella commit that pins them. A pinned commit may be fetched
 through an owning repository's branch or tag. From a clean checkout, verify
 that a recursive clone can fetch every pin before publishing the milestone tag.
+Recheck the [development guide](DEVELOPMENT.md) against those pins. Verify the
+documented Arch dependencies and a staged and nested debug session.
 
 ## License
 

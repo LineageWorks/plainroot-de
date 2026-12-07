@@ -39,3 +39,5 @@
 - The Markdown preview title wraps at larger text sizes in narrow windows.
 - C++ and Lua Todo share task rules with a headless fixture. Lua Todo search
   keeps focus while the list updates.
+- Documented Arch Linux development dependencies and how to run staged and
+  nested debug sessions. PlainrootDE has no official installation route yet.
