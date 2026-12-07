@@ -44,6 +44,7 @@
 - Added SDK support for bounded file and Lua reads through an open directory.
 - System Monitor uses one directory for its manifest, views, and graph files.
   Verified native reload, concurrent source renames, and outside links.
+- Fixed clipped System Monitor chart hints and CPU labels at larger text sizes.
 - Calculator keeps keypad labels visible when the system text size increases.
 - The IDE remembers each workspace's build system and toolchain choices
   across restarts.
