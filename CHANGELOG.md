@@ -29,3 +29,5 @@
 - Toolkit Showcase and Billiards share a shortcut configuration loader.
   Existing files work unchanged and failed reloads preserve active bindings.
 - Verified staged Vulkan recovery after a compositor disconnect on Labwc.
+- System Monitor clears stale live readings during a provider outage and
+  resumes updating when the provider returns.
