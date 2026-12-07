@@ -12,6 +12,7 @@
   sort menus with enlarged text and high-contrast palettes.
 - Editor keeps the displayed line and column in sync and restores the
   previous caret when undoing an input-method edit.
+- Appearance announces Apply outcomes to screen readers.
 - Verified desktop notification history, unread counts, and keyboard dismissal
   in English and Arabic.
 - Isolated home-relative exports in agent debug and headless sessions.
