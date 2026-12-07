@@ -11,3 +11,7 @@
 - Isolated home-relative exports in agent debug and headless sessions.
 - Fixed held shortcuts that could trigger a broader application action behind
   a window or modal binding.
+- Updated Art with the Modeler review candidate and preserved the approved
+  File Manager icon exports.
+- Added the shared Freedesktop, gesture, keybinding, and pointer interaction
+  skills to the workspace.
