@@ -59,3 +59,4 @@
   including in Arabic and Hebrew layouts.
 - Keep punctuation in reading order inside plain-text and Markdown file
   previews in Arabic and Hebrew sessions.
+- Keep the Hebrew File Chooser preview heading visible in a narrow window.
