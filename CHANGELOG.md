@@ -16,3 +16,5 @@
   File Manager icon exports.
 - Added the shared Freedesktop, gesture, keybinding, and pointer interaction
   skills to the workspace.
+- Fixed clean Games exports on the pinned Godot editor and verified startup
+  from all six staged executables.
