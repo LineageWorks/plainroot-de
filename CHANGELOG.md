@@ -8,3 +8,4 @@
   requesting application.
 - Verified desktop notification history, unread counts, and keyboard dismissal
   in English and Arabic.
+- Isolated home-relative exports in agent debug and headless sessions.
