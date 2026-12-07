@@ -54,3 +54,4 @@
   disconnects before dispatch.
 - Fixed `plainroot-ctl network disconnect` for mount IDs copied from its
   network list.
+- Fixed a shutdown race that could leave Storaged waiting for a bus event.
