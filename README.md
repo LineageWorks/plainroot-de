@@ -35,8 +35,20 @@ with:
 just init
 ```
 
-Each project is versioned independently. Commit and push changes from that
-project first, then commit the updated submodule pointer in this umbrella.
+## Umbrella releases
+
+Each project releases on its own schedule and maintains its own versions and
+changelog. The workspace, API, Desktop, Consumers, Extra Consumers, Dev Tools,
+and Games record their aggregate versions in `VERSION` and their milestone
+highlights in `CHANGELOG.md`. Each starts at `0.1.0` and marks its integration
+milestones with annotated Git tags such as `v0.1.0`. A milestone records the
+exact revisions that were verified together.
+
+Before tagging an umbrella milestone, review its branch and verify its staged
+build. Publish the required component commits through their owning repositories
+and publish the umbrella commit that pins them. Verify a recursive clone can
+fetch every pinned revision before publishing the umbrella tag. Component
+release tags can follow their own schedules.
 
 ## License
 
