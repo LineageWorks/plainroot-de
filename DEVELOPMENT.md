@@ -34,6 +34,13 @@ Lua 5.4. Rebuild the API and its consumers together when switching Lua ABIs.
 [GLib package files](https://archlinux.org/packages/core/x86_64/glib2/files/)
 · [Shaderc package](https://archlinux.org/packages/extra/x86_64/shaderc/)
 
+Check that the build tools can find GIO and the shader compiler.
+
+```sh
+pkg-config --modversion gio-2.0
+glslc --version
+```
+
 ### Install the Cava analyzer library
 
 Plainroot Audio requires the Cava analyzer headers and library, version
@@ -104,6 +111,8 @@ For localized sessions, enable the desired `UTF-8` entries in
 `/etc/locale.gen`, run `sudo locale-gen`, and verify with `locale -a`.
 The launchers map `en`, `de`, `ru`, `ar`, and `he` to `en_US`, `de_DE`,
 `ru_RU`, `ar_EG`, and `he_IL`. `system` uses the session locale.
+You can check which installed fonts Fontconfig selects for Arabic and Hebrew
+with `fc-match 'sans:lang=ar'` and `fc-match 'sans:lang=he'`.
 
 ## Clone and build
 
@@ -186,9 +195,11 @@ Consumers, Extra Consumers, Dev Tools, Games, and Agent Memory own their
 own run and stage recipes. Build or stage them from their own directories.
 
 - **Consumers and Extra Consumers.** Terminal needs `libghostty-vt` 1.0.2
-  or later. Install it with `sudo pacman -S --needed libghostty-vt`. For a
-  custom build, the Terminal README describes a user-owned prefix. The
-  other consumer applications use the base dependencies above.
+  or later. Install it with `sudo pacman -S --needed libghostty-vt` and run
+  `pkg-config --atleast-version=1.0.2 libghostty-vt` to check it. For a
+  custom build, the Terminal README describes a user-owned prefix and the
+  supported static package. The other consumer applications use the base
+  dependencies above.
   [Arch libghostty-vt package](https://archlinux.org/packages/extra/x86_64/libghostty-vt/)
   · [Consumers](https://github.com/LineageWorks/plainroot-desktop-consumers)
   · [Terminal](https://github.com/LineageWorks/plainroot-terminal#build-from-plainroot-desktop-consumers)
