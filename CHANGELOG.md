@@ -22,3 +22,4 @@
   shared backend.
 - Fixed date-sort label truncation in RSS by correcting shared dropdown sizing.
 - Refresh runtime libraries when staging a reused Snake build.
+- Restore Terminal typing and clipboard paste after switching windows.
