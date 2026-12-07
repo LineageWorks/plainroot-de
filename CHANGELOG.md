@@ -57,3 +57,5 @@
 - Fixed a shutdown race that could leave Storaged waiting for a bus event.
 - Keep the current File Manager breadcrumb visible when the window narrows,
   including in Arabic and Hebrew layouts.
+- Keep punctuation in reading order inside plain-text and Markdown file
+  previews in Arabic and Hebrew sessions.
