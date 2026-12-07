@@ -42,3 +42,5 @@
 - Documented Arch Linux development dependencies and how to run staged and
   nested debug sessions. PlainrootDE has no official installation route yet.
 - Calculator keeps keypad labels visible when the system text size increases.
+- The IDE remembers each workspace's build system and toolchain choices
+  across restarts.
