@@ -28,3 +28,4 @@
   reserves the appropriate work area.
 - Toolkit Showcase and Billiards share a shortcut configuration loader.
   Existing files work unchanged and failed reloads preserve active bindings.
+- Verified staged Vulkan recovery after a compositor disconnect on Labwc.
