@@ -6,3 +6,5 @@
   continuing to update visible outputs.
 - Keyboard cancellation in the native File Chooser restores focus to the
   requesting application.
+- Verified desktop notification history, unread counts, and keyboard dismissal
+  in English and Arabic.
