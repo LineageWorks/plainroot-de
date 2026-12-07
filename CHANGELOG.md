@@ -8,6 +8,8 @@
   continuing to update visible outputs.
 - Keyboard cancellation in the native File Chooser restores focus to the
   invoking control. Verified that Orca announces the control after dismissal.
+- Verified distinct keyboard focus and selection in Arabic and Hebrew RSS
+  sort menus with enlarged text and high-contrast palettes.
 - Verified desktop notification history, unread counts, and keyboard dismissal
   in English and Arabic.
 - Isolated home-relative exports in agent debug and headless sessions.
