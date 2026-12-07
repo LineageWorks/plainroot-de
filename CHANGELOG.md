@@ -41,6 +41,7 @@
   keeps focus while the list updates.
 - Documented Arch Linux development dependencies and how to run staged and
   nested debug sessions. PlainrootDE has no official installation route yet.
+- Added SDK support for bounded file and Lua reads through an open directory.
 - Calculator keeps keypad labels visible when the system text size increases.
 - The IDE remembers each workspace's build system and toolchain choices
   across restarts.
