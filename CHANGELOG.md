@@ -20,3 +20,4 @@
   from all six staged executables.
 - Made the Consumers stage relocatable when Terminal uses a workspace-local
   shared backend.
+- Fixed date-sort label truncation in RSS by correcting shared dropdown sizing.
