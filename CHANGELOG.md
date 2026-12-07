@@ -26,3 +26,5 @@
 - File Manager and File Chooser share local GTK bookmarks in Places.
 - Wayland reports the correct logical size of fractional outputs so Panel
   reserves the appropriate work area.
+- Toolkit Showcase and Billiards share a shortcut configuration loader.
+  Existing files work unchanged and failed reloads preserve active bindings.
