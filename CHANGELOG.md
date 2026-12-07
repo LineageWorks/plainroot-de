@@ -41,3 +41,4 @@
   keeps focus while the list updates.
 - Documented Arch Linux development dependencies and how to run staged and
   nested debug sessions. PlainrootDE has no official installation route yet.
+- Calculator keeps keypad labels visible when the system text size increases.
