@@ -37,3 +37,5 @@
 - Orca announces focus when opening or dismissing an Editor preview. Keyboard
   focus stays on the active control through live resize and larger Hebrew text.
 - The Markdown preview title wraps at larger text sizes in narrow windows.
+- C++ and Lua Todo share task rules with a headless fixture. Lua Todo search
+  keeps focus while the list updates.
