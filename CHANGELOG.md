@@ -2,7 +2,8 @@
 
 ## 0.1.0 (unreleased)
 
-- Establish umbrella versioning for the workspace and its release aggregates.
+- Start at `v0.1.0` for each umbrella's integration milestones. Components keep
+  their own release versions and schedules.
 - Panel now avoids rapid frame retries on hidden Wayland outputs while
   continuing to update visible outputs.
 - Keyboard cancellation in the native File Chooser restores focus to the

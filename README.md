@@ -37,18 +37,22 @@ just init
 
 ## Umbrella releases
 
-Each project releases on its own schedule and maintains its own versions and
-changelog. The workspace, API, Desktop, Consumers, Extra Consumers, Dev Tools,
-and Games record their aggregate versions in `VERSION` and their milestone
-highlights in `CHANGELOG.md`. Each starts at `0.1.0` and marks its integration
-milestones with annotated Git tags such as `v0.1.0`. A milestone records the
-exact revisions that were verified together.
+Each component owns its release schedule, versions, tags, and changelog. It can
+publish as soon as its own release checks pass. Components keep their own
+version numbers when an umbrella advances.
 
-Before tagging an umbrella milestone, review its branch and verify its staged
-build. Publish the required component commits through their owning repositories
-and publish the umbrella commit that pins them. Verify a recursive clone can
-fetch every pinned revision before publishing the umbrella tag. Component
-release tags can follow their own schedules.
+The workspace, API, Desktop, Consumers, Extra Consumers, Dev Tools, and Games
+each start at `0.1.0`. Each umbrella records its version in `VERSION`, summarizes
+what was verified together in `CHANGELOG.md`, and marks the milestone commit
+with an annotated tag such as `v0.1.0`. Each umbrella advances when its own
+integration milestone is ready. A workspace milestone records the exact
+umbrella revisions it pins.
+
+To publish an umbrella milestone, review its candidate branch and verify the
+staged build. Publish the pinned commits through their owning repositories,
+then publish the umbrella commit that pins them. A pinned commit may be fetched
+through an owning repository's branch or tag. From a clean checkout, verify
+that a recursive clone can fetch every pin before publishing the milestone tag.
 
 ## License
 
