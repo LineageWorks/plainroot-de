@@ -55,3 +55,5 @@
 - Fixed `plainroot-ctl network disconnect` for mount IDs copied from its
   network list.
 - Fixed a shutdown race that could leave Storaged waiting for a bus event.
+- Keep the current File Manager breadcrumb visible when the window narrows,
+  including in Arabic and Hebrew layouts.
