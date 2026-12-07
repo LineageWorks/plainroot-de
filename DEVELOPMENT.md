@@ -8,15 +8,18 @@ packages.
 
 ## Install the build dependencies
 
-On an up-to-date x86_64 Arch Linux system, install the build tools and the
-libraries used by the API and Desktop builds. Arch's library packages also
-provide the headers and linker files for these dependencies.
+Use an up-to-date x86_64 Arch Linux system. If you need to refresh the package
+database first, run a full upgrade with `sudo pacman -Syu`.
+[Arch system maintenance](https://wiki.archlinux.org/title/System_maintenance#Partial_upgrades_are_unsupported)
+
+Install the build tools and libraries used by the default API and Desktop
+builds. The Arch library packages include the headers and linker files.
 
 ```sh
 sudo pacman -S --needed base-devel git just meson ninja pkgconf cmake python gettext
 
 sudo pacman -S --needed \
-  abseil-cpp at-spi2-core curl dbus glib2 glib2-devel icu jansson libarchive \
+  abseil-cpp at-spi2-core curl dbus glib2 icu jansson libarchive \
   libsecret libxml2 lua openssl re2 spdlog sqlite systemd-libs util-linux-libs \
   ffmpeg fontconfig freetype2 fribidi harfbuzz libxcursor libxkbcommon \
   shaderc vulkan-headers vulkan-icd-loader wayland wayland-protocols \
@@ -63,33 +66,44 @@ fi
 
 Run the graphical examples from a terminal in an active Wayland session.
 Install a Vulkan driver for the GPU in that session, such as `vulkan-radeon`
-for AMD or `vulkan-intel` for Intel. `vulkaninfo --summary` lists the devices
-the Vulkan loader can see. The default nested debug workflow uses Hyprland,
-its `hyprctl` command, and WezTerm. A Hyprland host is required for the device
-profiles and special-workspace options.
+for AMD or `vulkan-intel` for Intel. Install the Vulkan diagnostic tools,
+desktop settings schemas, and fonts with the first command below. Add
+Hyprland and WezTerm if you will use nested debugging. A Hyprland host is
+required for the device profiles and special-workspace options.
 [Arch Vulkan setup](https://wiki.archlinux.org/title/Vulkan)
 · [Desktop debug workflow](https://github.com/LineageWorks/plainroot-desktop#tasks)
 
 ```sh
-sudo pacman -S --needed hyprland wezterm vulkan-tools gsettings-desktop-schemas noto-fonts
+sudo pacman -S --needed vulkan-tools gsettings-desktop-schemas noto-fonts
+sudo pacman -S --needed hyprland wezterm  # Nested debug sessions
 vulkaninfo --summary
 ```
 
-- **Audio:** For audio-reactive wallpaper and the visualizer, use a running
-  PipeWire session and a session manager such as WirePlumber. The `pipewire`,
-  `pipewire-audio`, and `wireplumber` Arch packages provide this setup. On a
-  PipeWire desktop, volume controls use its PulseAudio-compatible service
-  from `pipewire-pulse`. `wpctl status` checks the session and its outputs.
-- **File chooser and other portals:** Install `xdg-desktop-portal` and the
-  backend for the host desktop. `xdg-desktop-portal-gtk` supplies a GTK file
-  chooser fallback. Plainroot's own staged FileChooser routing is opt-in.
-  [Arch portal backend support](https://wiki.archlinux.org/title/XDG_Desktop_Portal)
-- **Captures:** Install `grim` for screenshots and `wf-recorder` if you need
-  recordings. The project launchers keep the session log paths by run ID.
-- **Localization:** Enable the desired `UTF-8` entries in `/etc/locale.gen`,
-  then run `sudo locale-gen` and verify with `locale -a`. The launchers map
-  `en`, `de`, `ru`, `ar`, and `he` to `en_US`, `de_DE`, `ru_RU`, `ar_EG`,
-  and `he_IL`. `system` uses the session locale.
+For audio-reactive wallpaper, the visualizer, and volume controls on a
+PipeWire desktop, use its running audio session. For a host you're setting up
+with PipeWire and WirePlumber, install the following packages and check the
+session with `wpctl status`. The `pipewire-pulse` package supplies the
+PulseAudio-compatible service that the volume controls use.
+
+```sh
+sudo pacman -S --needed pipewire pipewire-audio wireplumber pipewire-pulse
+```
+
+For portal-backed file dialogs, use `xdg-desktop-portal` with your host
+desktop's backend. Install the following packages if you need a GTK file
+chooser fallback. Plainroot's own staged FileChooser routing is opt-in.
+[Arch portal backend support](https://wiki.archlinux.org/title/XDG_Desktop_Portal)
+
+```sh
+sudo pacman -S --needed xdg-desktop-portal xdg-desktop-portal-gtk
+```
+
+Install `grim` for screenshots or `wf-recorder` for recordings.
+
+For localized sessions, enable the desired `UTF-8` entries in
+`/etc/locale.gen`, run `sudo locale-gen`, and verify with `locale -a`.
+The launchers map `en`, `de`, `ru`, `ar`, and `he` to `en_US`, `de_DE`,
+`ru_RU`, `ar_EG`, and `he_IL`. `system` uses the session locale.
 
 ## Clone and build
 
@@ -171,18 +185,21 @@ resolved recipe without starting it.
 Consumers, Extra Consumers, Dev Tools, Games, and Agent Memory own their
 own run and stage recipes. Build or stage them from their own directories.
 
-- **Consumers and Extra Consumers:** Terminal needs `libghostty-vt` 1.0.2 or
-  later. Its README shows how to provide the library and pkg-config metadata
-  through a user-owned prefix. The other consumer applications use the base
-  dependencies above. [Consumers](https://github.com/LineageWorks/plainroot-desktop-consumers)
+- **Consumers and Extra Consumers.** Terminal needs `libghostty-vt` 1.0.2
+  or later. Install it with `sudo pacman -S --needed libghostty-vt`. For a
+  custom build, the Terminal README describes a user-owned prefix. The
+  other consumer applications use the base dependencies above.
+  [Arch libghostty-vt package](https://archlinux.org/packages/extra/x86_64/libghostty-vt/)
+  · [Consumers](https://github.com/LineageWorks/plainroot-desktop-consumers)
   · [Terminal](https://github.com/LineageWorks/plainroot-terminal#build-from-plainroot-desktop-consumers)
   · [Extra Consumers](https://github.com/LineageWorks/plainroot-desktop-consumers-extra)
-- **Dev Tools and Agent Memory:** Add `cairo` and `nlohmann-json` from Arch
-  for Designer, or just `nlohmann-json` for Agent Memory alongside the base
-  dependencies. Dev Tools builds against the API and the Consumers Editor
-  library. See its build options for C++ import and debugger integrations.
+- **Dev Tools and Agent Memory.** Install Designer's additional dependencies
+  with `sudo pacman -S --needed cairo nlohmann-json`. Agent Memory only needs
+  `nlohmann-json` in addition to the base toolchain. Dev Tools builds against
+  the API and the Consumers Editor library. See its build options for C++
+  import and debugger integrations.
   [Dev Tools](https://github.com/LineageWorks/plainroot-devtools)
   · [Agent Memory](https://github.com/LineageWorks/plainroot-agent-memory)
-- **Games:** The Games recipes prepare the pinned Godot editor and export
+- **Games.** The Games recipes prepare the pinned Godot editor and export
   templates, use CMake and Ninja for extensions, and keep a separate stage.
   [Games](https://github.com/LineageWorks/plainroot-games)
