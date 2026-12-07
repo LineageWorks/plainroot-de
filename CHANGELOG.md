@@ -36,6 +36,8 @@
   apply requests.
 - Orca announces focus when opening or dismissing an Editor preview. Keyboard
   focus stays on the active control through live resize and larger Hebrew text.
+- Verified Editor wrapping and keyboard scrolling on Labwc. Page Down now
+  updates the accessible caret to match the insertion point.
 - The Markdown preview title wraps at larger text sizes in narrow windows.
 - C++ and Lua Todo share task rules with a headless fixture. Lua Todo search
   keeps focus while the list updates.
