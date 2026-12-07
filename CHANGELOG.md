@@ -24,3 +24,5 @@
 - Refresh runtime libraries when staging a reused Snake build.
 - Restore Terminal typing and clipboard paste after switching windows.
 - File Manager and File Chooser share local GTK bookmarks in Places.
+- Wayland reports the correct logical size of fractional outputs so Panel
+  reserves the appropriate work area.

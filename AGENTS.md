@@ -275,14 +275,16 @@ Important conclusions:
 
 ## Current plainroot-wayland findings
 
-`plainroot-wayland` 0.10.0 provides display dispatch, live output snapshots,
+`plainroot-wayland` 0.14.0 provides display dispatch, live output snapshots,
 keyboard and pointer input, and ordinary `xdg-shell` toplevels. It detects
 layer-shell and text-input-v3 capabilities and reports compositor suspension
 for supported toplevels. Applications use opaque C handles for these APIs.
 When a compositor exposes pointer gestures, clients can receive swipe and pinch
 sequences, including cancellation on focus or seat loss. Toplevels on the same
-connection can establish a local transient parent before mapping. Fractional
-scaling remains a future capability.
+connection can establish a local transient parent before mapping. Surfaces
+can opt in to fractional scaling when both fractional-scale-v1 and viewporter
+are present. Output snapshots use compositor-provided logical geometry when
+available and fall back to integer scale and transform.
 The C probe and protocol tests live in the `plainroot-wayland` repository.
 
 ## Current wallpaperd findings
