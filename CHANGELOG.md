@@ -2,6 +2,8 @@
 
 ## 0.1.0 (unreleased)
 
+- Fix compact Relay layout and keyboard scrolling and give the Godot demo
+  theme switch initial focus. Verify all six installed Games exports on Wayland.
 - Keep solid wallpapers responsive to audio on the selected output, including
   after the private PipeWire service reconnects.
 - Start at `v0.1.0` for each umbrella's integration milestones. Components keep
