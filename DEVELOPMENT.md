@@ -215,6 +215,33 @@ and `just session-logs RUN_ID` to inspect failures. Append `--plan --json`
 to the session options, before the `--` for an executable, to inspect the
 resolved recipe without starting it.
 
+## Generate the API reference
+
+Run the documentation recipe from the umbrella checkout after initializing the
+first-party submodules. It uses Git, Python 3, and Doxygen. On
+Arch Linux, the `doxygen` package supplies the generator. The reference builds
+directly from source and does not require a configured Meson tree or a desktop
+session. The configuration was verified with Doxygen 1.18.0.
+
+```sh
+just docs
+just docs --internal
+```
+
+Open `build-docs/api/html/index.html` to browse the native API headers. The
+machine-readable reference starts at `build-docs/api/xml/index.xml`. The
+maintainer command writes the same formats under `build-docs/internal/` and
+adds tracked C and C++ implementation sources, examples, and tests, including
+private members and file-local functions. It also indexes the shared headers
+under `detail/`. The public edition's runtime guide points to D-Bus, CLI, and
+Lua contracts in their native formats.
+
+Both editions read the current working copies of tracked files in this
+checkout and its initialized submodules. Generate from a clean checkout at
+the intended revision for release documentation. Third-party directories,
+untracked sibling projects, build outputs, and local configuration are outside
+the generated reference.
+
 ## Build another workspace project
 
 Consumers, Extra Consumers, Dev Tools, Games, and Agent Memory own their
