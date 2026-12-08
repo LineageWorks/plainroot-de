@@ -217,6 +217,9 @@ resolved recipe without starting it.
 
 ## Generate the API reference
 
+Use the [code documentation skill](plainroot-skills/skills/plainroot-code-documentation/SKILL.md)
+when writing or reviewing source comments for the generated reference.
+
 Run the documentation recipe from the umbrella checkout after initializing the
 first-party submodules. It uses Git, Python 3, and Doxygen. On
 Arch Linux, the `doxygen` package supplies the generator. The reference builds
