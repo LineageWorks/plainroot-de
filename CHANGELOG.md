@@ -13,6 +13,9 @@
   after the private PipeWire service reconnects.
 - Start at `v0.1.0` for each umbrella's integration milestones. Components keep
   their own release versions and schedules.
+- Added source-level API documentation and Doxygen builds for searchable HTML
+  and machine-readable XML. The shared code documentation skill covers writing
+  contracts and verifying both references.
 - Panel now avoids rapid frame retries on hidden Wayland outputs while
   continuing to update visible outputs.
 - Keyboard cancellation in the native File Chooser restores focus to the
