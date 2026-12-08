@@ -14,6 +14,7 @@
   previous caret when undoing an input-method edit.
 - Appearance announces Apply outcomes to screen readers.
 - Terminal exposes the current viewport and caret to screen readers.
+- Calculator resizes the Graph controls to fit enlarged localized text.
 - Verified desktop notification history, unread counts, and keyboard dismissal
   in English and Arabic.
 - Isolated home-relative exports in agent debug and headless sessions.
