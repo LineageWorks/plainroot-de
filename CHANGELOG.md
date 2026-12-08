@@ -2,6 +2,8 @@
 
 ## 0.1.0 (unreleased)
 
+- Keep solid wallpapers responsive to audio on the selected output, including
+  after the private PipeWire service reconnects.
 - Start at `v0.1.0` for each umbrella's integration milestones. Components keep
   their own release versions and schedules.
 - Panel now avoids rapid frame retries on hidden Wayland outputs while
