@@ -2,6 +2,7 @@
 
 ## 0.1.0 (unreleased)
 
+- Install all five Consumer launcher icons in hicolor for other icon themes.
 - Fix compact Relay layout and keyboard scrolling and give the Godot demo
   theme switch initial focus. Verify all six installed Games exports on Wayland.
 - Keep solid wallpapers responsive to audio on the selected output, including
