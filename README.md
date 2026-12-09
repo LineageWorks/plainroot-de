@@ -39,6 +39,12 @@ with:
 just init
 ```
 
+## API reference
+
+Run `just docs` from this checkout to generate browsable HTML and
+machine-readable XML from the component headers. See the prerequisites and
+maintainer edition in the [development guide](DEVELOPMENT.md#generate-the-api-reference).
+
 ## Umbrella releases
 
 Each component owns its release schedule, versions, tags, and changelog. It can

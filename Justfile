@@ -11,6 +11,10 @@ status:
     git status --short --branch
     git submodule foreach --recursive 'git status --short --branch'
 
+# Generate the HTML and XML API reference. Pass --internal for implementation sources.
+docs *args:
+    python3 docs/api/build.py {{args}}
+
 # Push only the umbrella commit; project repositories are pushed separately.
 push:
     git push origin HEAD
