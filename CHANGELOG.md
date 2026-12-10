@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Pin the independently versioned Plainroot Auth repository in the API workspace.
 - Added source-level API documentation and Doxygen builds for searchable HTML
   and machine-readable XML. The shared code documentation skill covers writing
   contracts and verifying both references.
