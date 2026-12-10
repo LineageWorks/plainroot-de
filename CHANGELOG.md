@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Apply the XDG config fallback to Places and bookmarks in both File Chooser entry points.
 - Respect the XDG config directory fallback for File Manager Places and GTK
   bookmarks.
 - Reduce UI layout CPU time by resolving widget margins together.
