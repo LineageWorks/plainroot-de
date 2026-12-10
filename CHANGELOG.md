@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Respect the XDG config directory fallback for File Manager Places and GTK
+  bookmarks.
 - Reduce UI layout CPU time by resolving widget margins together.
 - Pin the independently versioned Plainroot Auth repository in the API workspace.
 - Added source-level API documentation and Doxygen builds for searchable HTML
