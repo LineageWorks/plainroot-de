@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Keep punctuation in reading order in mixed-language Editor and IDE Markdown previews.
+
 - Qualify the Godot 4.8 stable toolchain and pin the staged Games update.
 
 - Apply the XDG config fallback to Places and bookmarks in both File Chooser entry points.
