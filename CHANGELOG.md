@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Clean up development-session runtime files after private portal mounts close.
+
 - Fix a Russian File Chooser layout error that prevented the portal from opening.
 
 - Apply the selected locale when launching the Godot 3D demo.
