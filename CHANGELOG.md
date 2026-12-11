@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Install Godot and bundled component notices alongside the Games exports.
+
 - Preserve valid Starship settings when Appearance exports a palette.
 
 - Let assistive technology locate visible characters in scrolled text fields and Editor.
