@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Publish semantic chart roles for Toolkit and Calculator plots.
+
 - Keep hand-maintained Vim and WezTerm files when Appearance applies a palette.
 
 - Install Godot and bundled component notices alongside the Games exports.
