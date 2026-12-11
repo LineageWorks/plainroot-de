@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Show the cause of failed theme application in plainroot-ctl.
+
 - Reveal the focused System Monitor process column when navigating by keyboard.
 
 - Expand the Games diagnostics for maximized Wayland windows and verify
