@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add undo and redo for committed desktop widget moves and resizes.
+
 - Fix stale opacity pixels when a compositing layer and another part of the frame change together.
 
 - Keep keyboard focus visible and cancel hidden drag selections when responsive layouts switch.
