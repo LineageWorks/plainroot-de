@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Keep focused File Chooser tiles visible after grid reflow.
+
 - Pin the About text reflow and keyboard scrolling fix.
 
 - Add component changelog baselines for the published PlainrootDE workspace.
