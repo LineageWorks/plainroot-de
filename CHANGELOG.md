@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add File Manager's ordinary-file Templates pilot with collision-safe copying.
+
 - Require six logical pixels to begin moving or resizing desktop widgets and
   cancel unfinished placement when focus or the output changes.
 
