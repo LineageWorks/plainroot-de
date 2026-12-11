@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pin the About text reflow and keyboard scrolling fix.
+
 - Add component changelog baselines for the published PlainrootDE workspace.
 
 - Fix text rendering with Arch’s optional emoji font and document the package.
