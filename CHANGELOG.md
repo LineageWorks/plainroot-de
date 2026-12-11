@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Expand the Games diagnostics for maximized Wayland windows and verify
+  startup fullscreen on all six staged exports.
+
 - Clean up development-session runtime files after private portal mounts close.
 
 - Fix a Russian File Chooser layout error that prevented the portal from opening.
