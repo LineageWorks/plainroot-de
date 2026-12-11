@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Announce the active System Monitor process column to screen readers during keyboard navigation.
+
 - Show the cause of failed theme application in plainroot-ctl.
 
 - Reveal the focused System Monitor process column when navigating by keyboard.
