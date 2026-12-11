@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Let assistive technology locate visible characters in scrolled text fields and Editor.
+
 - Load the packaged Billiards interface from a relocated installation.
 
 - Restore function keys and Insert in Terminal through the focused-widget input path.
