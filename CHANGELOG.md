@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Reveal the focused System Monitor process column when navigating by keyboard.
+
 - Expand the Games diagnostics for maximized Wayland windows and verify
   startup fullscreen on all six staged exports.
 
