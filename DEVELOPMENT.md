@@ -101,6 +101,15 @@ sudo pacman -S --needed hyprland wezterm  # Nested debug sessions
 vulkaninfo --summary
 ```
 
+For emoji characters in Plainroot text, install the optional system font.
+The staged applications use it as a glyph fallback.
+
+```sh
+sudo pacman -S --needed noto-fonts-emoji
+```
+
+[Arch emoji font package](https://archlinux.org/packages/extra/any/noto-fonts-emoji/)
+
 For audio-reactive wallpaper, the visualizer, and volume controls on a
 PipeWire desktop, use its running audio session. For a host you're setting up
 with PipeWire and WirePlumber, install the following packages and check the

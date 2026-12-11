@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Fix text rendering with Arch’s optional emoji font and document the package.
+
 - Publish semantic chart roles for Toolkit and Calculator plots.
 
 - Keep hand-maintained Vim and WezTerm files when Appearance applies a palette.
