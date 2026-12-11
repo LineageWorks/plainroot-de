@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Require six logical pixels to begin moving or resizing desktop widgets and
+  cancel unfinished placement when focus or the output changes.
+
 - Announce the active System Monitor process column to screen readers during keyboard navigation.
 
 - Show the cause of failed theme application in plainroot-ctl.
