@@ -20,8 +20,8 @@ sudo pacman -S --needed base-devel git just meson ninja pkgconf cmake python get
 
 sudo pacman -S --needed \
   abseil-cpp at-spi2-core curl dbus glib2 icu jansson libarchive \
-  libsecret libxml2 lua openssl re2 spdlog sqlite systemd-libs util-linux-libs \
-  ffmpeg fontconfig freetype2 fribidi harfbuzz libxcursor libxkbcommon \
+  libsecret libxml2 lua openssl re2 spdlog sqlite systemd-libs \
+  tomlplusplus util-linux-libs ffmpeg fontconfig freetype2 fribidi harfbuzz libxcursor libxkbcommon \
   shaderc vulkan-headers vulkan-icd-loader wayland wayland-protocols \
   giflib libavif libheif libjpeg-turbo libjxl libpng libraw librsvg libtiff \
   libwebp openexr openjpeg2 libcanberra libpipewire libpulse
@@ -33,6 +33,9 @@ the Lua development files used by the default build. The API also accepts
 Lua 5.4. Rebuild the API and its consumers together when switching Lua ABIs.
 [GLib package files](https://archlinux.org/packages/core/x86_64/glib2/files/)
 · [Shaderc package](https://archlinux.org/packages/extra/x86_64/shaderc/)
+
+Appearance uses `tomlplusplus` to preserve Starship prompt settings when
+exporting a palette.
 
 Check that the build tools can find GIO and the shader compiler.
 
