@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Keep obsolete announcements from replaying when accessibility is re-enabled.
+
 - Keep focused File Chooser tiles visible after grid reflow.
 
 - Pin the About text reflow and keyboard scrolling fix.
