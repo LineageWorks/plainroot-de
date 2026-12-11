@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Advance API pins for localized disclosure and dropdown accessibility actions.
+
 - Advance API and Consumers for Terminal scrollback screen-reader review.
 
 - Add DasCapital's read-only production view for the furniture scenario.
