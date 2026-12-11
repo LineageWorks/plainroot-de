@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expose visible Markdown preview text geometry to assistive technology.
+
 - Add Snake controller menu selection, steering, and pause controls.
 
 - Align umbrella changelogs with the published `v0.1.0` milestone tags.
