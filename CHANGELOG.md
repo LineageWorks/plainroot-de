@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Load the packaged Billiards interface from a relocated installation.
+
 - Restore function keys and Insert in Terminal through the focused-widget input path.
 
 - Pin the nested Hyprland workspace visibility check for debug captures.
