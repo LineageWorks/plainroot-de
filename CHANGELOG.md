@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Support direct editing of standard text fields and areas through AT-SPI.
+
 - Add undo and redo for committed desktop widget moves and resizes.
 
 - Fix stale opacity pixels when a compositing layer and another part of the frame change together.
