@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add DasCapital's read-only production view for the furniture scenario.
+
 - Add File Manager's ordinary-file Templates pilot with collision-safe copying.
 
 - Require six logical pixels to begin moving or resizing desktop widgets and
