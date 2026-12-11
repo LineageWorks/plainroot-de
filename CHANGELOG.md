@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Keep hand-maintained Vim and WezTerm files when Appearance applies a palette.
+
 - Install Godot and bundled component notices alongside the Games exports.
 
 - Preserve valid Starship settings when Appearance exports a palette.
