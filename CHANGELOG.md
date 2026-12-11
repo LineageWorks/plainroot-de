@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Apply the selected locale when launching the Godot 3D demo.
+
 - Keep punctuation in reading order in mixed-language Editor and IDE Markdown previews.
 
 - Qualify the Godot 4.8 stable toolchain and pin the staged Games update.
