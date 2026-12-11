@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add component changelog baselines for the published PlainrootDE workspace.
+
 - Fix text rendering with Arch’s optional emoji font and document the package.
 
 - Publish semantic chart roles for Toolkit and Calculator plots.
