@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Keep keyboard focus visible and cancel hidden drag selections when responsive layouts switch.
+
 - Expose visible Markdown preview text geometry to assistive technology.
 
 - Add Snake controller menu selection, steering, and pause controls.
