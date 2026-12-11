@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Fix stale opacity pixels when a compositing layer and another part of the frame change together.
+
 - Keep keyboard focus visible and cancel hidden drag selections when responsive layouts switch.
 
 - Expose visible Markdown preview text geometry to assistive technology.
