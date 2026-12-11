@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Discover wallpapers in the configured XDG Pictures folder across Appearance and plainroot-ctl.
+
 - Support direct editing of standard text fields and areas through AT-SPI.
 
 - Add undo and redo for committed desktop widget moves and resizes.
