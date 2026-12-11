@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Restore function keys and Insert in Terminal through the focused-widget input path.
+
 - Pin the nested Hyprland workspace visibility check for debug captures.
 
 - Discover wallpapers in the configured XDG Pictures folder across Appearance and plainroot-ctl.
