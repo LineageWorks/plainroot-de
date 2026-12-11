@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Align umbrella changelogs with the published `v0.1.0` milestone tags.
+
 - Pin consistent, bounded standalone Agent Memory exports.
 
 - Advance API pins for localized disclosure and dropdown accessibility actions.
