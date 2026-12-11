@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pin consistent, bounded standalone Agent Memory exports.
+
 - Advance API pins for localized disclosure and dropdown accessibility actions.
 
 - Advance API and Consumers for Terminal scrollback screen-reader review.
