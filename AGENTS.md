@@ -208,7 +208,7 @@ hidden. The user can open it from the host panel.
 
 When creating or extending a user-facing consumer application, apply the
 [PlainrootDE consumer localization skill](plainroot-skills/skills/plainroot-consumer-localization/SKILL.md).
-Provide English source strings and complete German (`de`, Deutsch), Russian
+Provide English source strings and complete German (`de`, Deutsch), Italian (`it`, Italiano), Russian
 (`ru`), Arabic (`ar`), and Hebrew (`he`) catalogs with the application.
 
 ## Findings from the existing settings implementation
